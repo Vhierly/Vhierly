@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Vhierly — Native desktop software in Rust and Tauri, multi-agent Python tooling">
+  <defs>
+    <pattern id="dotgrid-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#1b2330"/>
+    </pattern>
+    <radialGradient id="glow-gold-dark" cx="86%" cy="14%" r="52%">
+      <stop offset="0%" stop-color="#c8a96e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#c8a96e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan-dark" cx="14%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#24c8db" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#24c8db" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="monogram-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c8a96e"/>
+      <stop offset="100%" stop-color="#e06c3a"/>
+    </linearGradient>
+    <clipPath id="frame-clip-dark">
+      <rect x="0.5" y="0.5" width="899" height="219" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-dark)">
+    <rect width="900" height="220" fill="#0d1117"/>
+    <rect width="900" height="220" fill="url(#dotgrid-dark)"/>
+    <rect width="900" height="220" fill="url(#glow-gold-dark)"/>
+    <rect width="900" height="220" fill="url(#glow-cyan-dark)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="219" rx="16" fill="none" stroke="#262f3d" stroke-width="1"/>
+
+  <!-- Geometric Monogram Badge -->
+  <g transform="translate(42, 56)">
+    <rect x="0" y="0" width="82" height="82" rx="18" fill="#121822" stroke="url(#monogram-grad-dark)" stroke-width="1.8"/>
+    <rect x="5" y="5" width="72" height="72" rx="14" fill="none" stroke="#262f3d" stroke-width="0.8"/>
+    <path d="M22 25 L41 59 L60 25" fill="none" stroke="url(#monogram-grad-dark)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="41" cy="24" r="3" fill="#24c8db"/>
+  </g>
+
+  <!-- Active Status Pill -->
+  <g transform="translate(148, 38)">
+    <rect width="268" height="26" rx="13" fill="#131c26" stroke="#262f3d" stroke-width="1"/>
+    <circle cx="15" cy="13" r="4" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="27" y="17" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">ACTIVE · STREAMBERT-RS V0.6.1</text>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="148" y="104" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Vhierly</text>
+  <text x="148" y="135" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Native desktop software in Rust &amp; Tauri · Multi-agent Python tooling</text>
+
+  <!-- Tech Stack Chips -->
+  <g transform="translate(148, 158)"><rect width="58" height="26" rx="6" fill="#161d29" stroke="#2b3648" stroke-width="1"/><circle cx="12" cy="13" r="3" fill="#e06c3a"/><text x="21" y="17" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Rust</text></g>
+  <g transform="translate(214, 158)"><rect width="82" height="26" rx="6" fill="#161d29" stroke="#2b3648" stroke-width="1"/><circle cx="12" cy="13" r="3" fill="#24c8db"/><text x="21" y="17" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Tauri v2</text></g>
+  <g transform="translate(304, 158)"><rect width="96" height="26" rx="6" fill="#161d29" stroke="#2b3648" stroke-width="1"/><circle cx="12" cy="13" r="3" fill="#c8a96e"/><text x="21" y="17" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">TypeScript</text></g>
+  <g transform="translate(408, 158)"><rect width="72" height="26" rx="6" fill="#161d29" stroke="#2b3648" stroke-width="1"/><circle cx="12" cy="13" r="3" fill="#3fb950"/><text x="21" y="17" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Python</text></g>
+
+  <!-- Right-Side Workspace Architecture Mini-Diagram -->
+  <g transform="translate(624, 30)">
+    <rect width="242" height="160" rx="12" fill="#101620" stroke="#262f3d" stroke-width="1"/>
+    <text x="14" y="21" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1">WORKSPACE TOPOLOGY</text>
+    <circle cx="222" cy="17" r="3" fill="#c8a96e"/>
+
+    <!-- Connector Lines -->
+    <path d="M121 56 L121 68 M121 68 L44 68 L44 76 M121 68 L121 76 M121 68 L198 68 L198 76" fill="none" stroke="#262f3d" stroke-width="1.2"/>
+    <path d="M44 104 L44 114 L121 114 M121 104 L121 122 M198 104 L198 114 L121 114" fill="none" stroke="#262f3d" stroke-width="1.2"/>
+
+    <!-- Top Node: streambert-core -->
+    <rect x="52" y="32" width="138" height="24" rx="6" fill="#161e2b" stroke="#c8a96e" stroke-width="1"/>
+    <circle cx="64" cy="44" r="2.5" fill="#c8a96e"/>
+    <text x="73" y="48" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">streambert-core</text>
+
+    <!-- Middle Nodes: media, downloads, library -->
+    <rect x="12" y="76" width="64" height="28" rx="6" fill="#161e2b" stroke="#262f3d" stroke-width="1"/>
+    <circle cx="21" cy="90" r="2.3" fill="#e06c3a"/>
+    <text x="29" y="94" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">media</text>
+
+    <rect x="82" y="76" width="78" height="28" rx="6" fill="#161e2b" stroke="#262f3d" stroke-width="1"/>
+    <circle cx="91" cy="90" r="2.3" fill="#24c8db"/>
+    <text x="99" y="94" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">downloads</text>
+
+    <rect x="166" y="76" width="64" height="28" rx="6" fill="#161e2b" stroke="#262f3d" stroke-width="1"/>
+    <circle cx="175" cy="90" r="2.3" fill="#3fb950"/>
+    <text x="183" y="94" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">library</text>
+
+    <!-- Bottom Node: tauri desktop -->
+    <rect x="44" y="122" width="154" height="26" rx="6" fill="#161e2b" stroke="#24c8db" stroke-width="1"/>
+    <circle cx="57" cy="135" r="2.5" fill="#24c8db"/>
+    <text x="66" y="139" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">tauri v2 + react</text>
+  </g>
+</svg>
